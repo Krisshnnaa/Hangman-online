@@ -13,8 +13,10 @@
 
       <!-- Player information -->
       <div id="player-info">
-        <h2>Player 1</h2>
-        <p>Choose a secret word for Player 2</p>
+        <p id="player-turn">Player 1: Enter the secret word</p>
+
+        <!-- <h2>Player 1</h2>
+        <p>Choose a secret word for Player 2</p> -->
       </div>
 
       <!-- Secret word setup -->
@@ -35,7 +37,105 @@
         <div id="word-display"></div>
 
         <div id="hangman-drawing">
-          <!-- Hangman drawing will be added later -->
+          <svg viewbox="0 0 200 200" width="200" height="220">
+            <line
+              x1="20"
+              y1="200"
+              x2="180"
+              y2="200"
+              stroke="white"
+              stroke-width="4"
+            />
+            <line
+              x1="60"
+              y1="200"
+              x2="60"
+              y2="20"
+              stroke="white"
+              stroke-width="4"
+            />
+
+            <line
+              x1="58"
+              y1="20"
+              x2="140"
+              y2="20"
+              stroke="white"
+              stroke-width="4"
+            />
+
+            <line
+              x1="138"
+              y1="20"
+              x2="138"
+              y2="60"
+              stroke="white"
+              stroke-width="4"
+            />
+
+            <!-- circle -->
+            <circle
+              class="hangman-part"
+              class="hangman-part"
+              cx="138"
+              cy="80"
+              r="20"
+              stroke="#f87171"
+              stroke-width="3"
+              fill="none"
+            />
+
+            <line
+              class="hangman-part"
+              x1="138"
+              y1="103"
+              x2="138"
+              y2="150"
+              stroke="white"
+              stroke-width="4"
+            />
+
+            <!-- hands -->
+            <line
+              class="hangman-part"
+              x1="138"
+              y1="113"
+              x2="118"
+              y2="123"
+              stroke="white"
+              stroke-width="4"
+            />
+
+            <line
+              class="hangman-part"
+              x1="138"
+              y1="113"
+              x2="158"
+              y2="123"
+              stroke="white"
+              stroke-width="4"
+            />
+            <!-- legs -->
+
+            <line
+              class="hangman-part"
+              x1="138"
+              y1="148"
+              x2="118"
+              y2="160"
+              stroke="white"
+              stroke-width="4"
+            />
+            <line
+              class="hangman-part"
+              x1="138"
+              y1="148"
+              x2="158"
+              y2="160"
+              stroke="white"
+              stroke-width="4"
+            />
+          </svg>
         </div>
 
         <p>
@@ -48,6 +148,10 @@
         <h3 id="game-message"></h3>
 
         <button id="next-round" hidden>Next Round</button>
+        <div id="score-board">
+          <p>Player 1: <span id="player1-score">0</span></p>
+          <p>Player 2: <span id="player2-score">0</span></p>
+        </div>
       </section>
     </main>
 
